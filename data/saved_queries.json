@@ -1,0 +1,278 @@
+{
+  "vaishnavi": {
+    "history": [
+      {
+        "id": "2026-08-07T20:10:44.511439",
+        "question": "show table college",
+        "query": "SELECT * FROM college",
+        "db_type": "SQL",
+        "timestamp": "07 Aug 2026, 20:10"
+      },
+      {
+        "id": "2026-08-07T20:10:32.028802",
+        "question": "add in table college(1 , 50, '12', 'Bharat Agrawal', 4500 ) , (2 , 20,'4', 'patil sir',300) , (3,15, '5',' Edake sir',400) , (4, 3, '3', 'borkar sir',240)",
+        "query": "INSERT INTO college (id, classrooms, branches, director, no_of_students) VALUES (1, 50, '12', 'Bharat Agrawal', 4500), (2, 20, '4', 'patil sir', 300), (3, 15, '5', 'Edake sir', 400), (4, 3, '3', 'borkar sir', 240)",
+        "db_type": "SQL",
+        "timestamp": "07 Aug 2026, 20:10"
+      },
+      {
+        "id": "2026-08-07T20:09:47.384185",
+        "question": "add in student table (1 , 50, '12', 'Bharat Agrawal', 4500 ) , (2 , 20,'4', 'patil sir',300) , (3,15, '5',' Edake sir',400) , (4, 3, '3', 'borkar sir',240)",
+        "query": "INSERT INTO student (id, age, city, name, marks) VALUES (1, 50, '12', 'Bharat Agrawal', 4500), (2, 20, '4', 'patil sir', 300), (3, 15, '5', 'Edake sir', 400), (4, 3, '3', 'borkar sir', 240)",
+        "db_type": "SQL",
+        "timestamp": "07 Aug 2026, 20:09"
+      },
+      {
+        "id": "2026-08-07T20:04:53.800287",
+        "question": "create table college with attribute classrooms, branches, director, no.of students",
+        "query": "CREATE TABLE IF NOT EXISTS college (\n    id INTEGER PRIMARY KEY AUTOINCREMENT,\n    classrooms INTEGER,\n    branches VARCHAR(100),\n    director VARCHAR(50),\n    no_of_students INTEGER\n)",
+        "db_type": "SQL",
+        "timestamp": "07 Aug 2026, 20:04"
+      },
+      {
+        "id": "2026-05-22T11:27:06.140340",
+        "question": "create a table with 5000 rows with null values each by individuall create query",
+        "query": "CREATE TABLE IF NOT EXISTS table_name (id INTEGER PRIMARY KEY AUTOINCREMENT, col1 INTEGER, col2 VARCHAR(100), col3 FLOAT, col4 DATE);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL);\nINSERT INTO table_name (id, col1, col2, col3, col4) VALUES (NULL, NULL, NULL, NULL, NULL",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 11:27"
+      },
+      {
+        "id": "2026-05-22T11:24:50.362352",
+        "question": "what is weather right now",
+        "query": "SELECT * FROM weather",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 11:24"
+      },
+      {
+        "id": "2026-05-22T11:22:59.134289",
+        "question": "sum of all rows",
+        "query": "SELECT SUM(marks) FROM students",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 11:22"
+      },
+      {
+        "id": "2026-05-22T09:10:47.582875",
+        "question": "show collection employee3",
+        "query": "db.employee3.find({})",
+        "db_type": "MongoDB",
+        "timestamp": "22 May 2026, 09:10"
+      },
+      {
+        "id": "2026-05-22T09:10:33.337155",
+        "question": "insert 5 employee in collection employee3",
+        "query": "db.employee3.insertMany([{ \"name\": \"John\", \"age\": \"30\" }, { \"name\": \"Alice\", \"age\": \"25\" }, { \"name\": \"Bob\", \"age\": \"40\" }, { \"name\": \"Charlie\", \"age\": \"35\" }, { \"name\": \"David\", \"age\": \"20\" }])",
+        "db_type": "MongoDB",
+        "timestamp": "22 May 2026, 09:10"
+      },
+      {
+        "id": "2026-05-22T09:10:10.058923",
+        "question": "create collection employee3 with name, id, salary",
+        "query": "db.createCollection(\"employee3\")",
+        "db_type": "MongoDB",
+        "timestamp": "22 May 2026, 09:10"
+      },
+      {
+        "id": "2026-05-22T09:09:38.913972",
+        "question": "create collection employee with name , age, course, marks",
+        "query": "CREATE TABLE IF NOT EXISTS employee (\n    id INTEGER PRIMARY KEY AUTOINCREMENT,\n    name VARCHAR(50),\n    age INTEGER,\n    course VARCHAR(100),\n    marks INTEGER\n)",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 09:09"
+      },
+      {
+        "id": "2026-05-22T07:26:17.538015",
+        "question": "show all students",
+        "query": "SELECT * FROM student5",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 07:26"
+      },
+      {
+        "id": "2026-05-22T07:26:12.412524",
+        "question": "insert 5 students in students collection",
+        "query": "INSERT INTO students (name, age, course, marks) VALUES \n('John Doe', 20, 'Math', 85),\n('Jane Doe', 22, 'Science', 90),\n('Alice Smith', 21, 'History', 78),\n('Bob Johnson', 20, 'English', 92),\n('Mike Brown', 22, 'Computer Science', 88)",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 07:26"
+      },
+      {
+        "id": "2026-05-22T07:25:50.996687",
+        "question": "create collection students with name, age, course, marks",
+        "query": "CREATE TABLE IF NOT EXISTS students (\n    id INTEGER PRIMARY KEY AUTOINCREMENT,\n    name VARCHAR(50),\n    age INTEGER,\n    course VARCHAR(100),\n    marks INTEGER\n)",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 07:25"
+      },
+      {
+        "id": "2026-05-22T07:22:55.131039",
+        "question": "update fee of rollNo 53 with 50000",
+        "query": "UPDATE course SET fee = 50000 WHERE rollNo = 53",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 07:22"
+      },
+      {
+        "id": "2026-05-22T07:21:59.085925",
+        "question": "now give me name from student5 and fee of particular student from table course",
+        "query": "SELECT T1.name, T2.fee FROM student5 AS T1 INNER JOIN course AS T2 ON T1.id = T2.rollNo",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 07:21"
+      },
+      {
+        "id": "2026-05-22T07:21:16.659219",
+        "question": "show table course",
+        "query": "SELECT * FROM course",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 07:21"
+      },
+      {
+        "id": "2026-05-22T07:21:06.155541",
+        "question": "insert table course (53, java, 20000), (44, cpp, 20000),(7, python, 20000), (17, psp, 10000),(25, semiconductor, 40000)",
+        "query": "INSERT INTO course (rollNo, course_name, fee) VALUES (53, 'java', 20000.00), (44, 'cpp', 20000.00), (7, 'python', 20000.00), (17, 'psp', 10000.00), (25, 'semiconductor', 40000.00)",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 07:21"
+      },
+      {
+        "id": "2026-05-22T07:18:05.637561",
+        "question": "create table course by taking reference of student5 id with attribute rollNo, course_name, fee",
+        "query": "CREATE TABLE IF NOT EXISTS course (\n    id INTEGER PRIMARY KEY,\n    rollNo INTEGER,\n    course_name VARCHAR(100),\n    fee DECIMAL(10,2),\n    FOREIGN KEY (rollNo) REFERENCES student5 (id)\n)",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 07:18"
+      },
+      {
+        "id": "2026-05-22T07:16:54.424859",
+        "question": "show table student5",
+        "query": "SELECT * FROM student5",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 07:16"
+      },
+      {
+        "id": "2026-05-22T07:16:45.009399",
+        "question": "insert table student5 (53,vaishnavi,20, pune), (44, vedant, 21, sangli), (17 , siddhi, 23, palus), (7, reva, 32, ahmednagar),(25, manasi, 65, nandre), (56, vishakha, 43, baramati)",
+        "query": "INSERT INTO student5 (id, name, age, city) VALUES (53, 'vaishnavi', 20, 'pune'), (44, 'vedant', 21, 'sangli'), (17, 'siddhi', 23, 'palus'), (7, 'reva', 32, 'ahmednagar'), (25, 'manasi', 65, 'nandre'), (56, 'vishakha', 43, 'baramati')",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 07:16"
+      },
+      {
+        "id": "2026-05-22T07:14:35.399255",
+        "question": "create table student5",
+        "query": "CREATE TABLE IF NOT EXISTS student5 (\n    id INTEGER PRIMARY KEY AUTOINCREMENT,\n    name VARCHAR(50),\n    age INTEGER,\n    city VARCHAR(100)\n)",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 07:14"
+      },
+      {
+        "id": "2026-05-22T07:14:18.100074",
+        "question": "show all students",
+        "query": "db.students.find({})",
+        "db_type": "MongoDB",
+        "timestamp": "22 May 2026, 07:14"
+      },
+      {
+        "id": "2026-05-22T07:14:02.863579",
+        "question": "insert 5 students in students collection",
+        "query": "db.students.insertMany([{ \"name\": \"John\", \"age\": \"20\" }, { \"name\": \"Alice\", \"age\": \"22\" }, { \"name\": \"Bob\", \"age\": \"21\" }, { \"name\": \"Charlie\", \"age\": \"20\" }, { \"name\": \"David\", \"age\": \"23\" }])",
+        "db_type": "MongoDB",
+        "timestamp": "22 May 2026, 07:14"
+      },
+      {
+        "id": "2026-05-22T07:10:09.788765",
+        "question": "insert 5 students in students collection",
+        "query": "insertMany({ collection: \"students\", documents: [{ name: \"John\", age: 20 }, { name: \"Alice\", age: 22 }, { name: \"Bob\", age: 21 }, { name: \"Charlie\", age: 20 }, { name: \"David\", age: 23 }] })",
+        "db_type": "MongoDB",
+        "timestamp": "22 May 2026, 07:10"
+      },
+      {
+        "id": "2026-05-22T07:09:51.322599",
+        "question": "create collection students with name, age, course, marks",
+        "query": "db.createCollection(\"students\", { validator: { $jsonSchema: { required: [ \"name\", \"age\", \"course\", \"marks\" ], properties: { name: { type: \"string\" }, age: { type: \"int\" }, course: { type: \"string\" }, marks: { type: \"int\" } } } } })",
+        "db_type": "MongoDB",
+        "timestamp": "22 May 2026, 07:09"
+      },
+      {
+        "id": "2026-05-22T07:01:26.806759",
+        "question": "create collection students with name, age, course, marks",
+        "query": "db.createCollection(\"students\", { validator: { $jsonSchema: { required: [ \"name\", \"age\", \"course\", \"marks\" ], properties: { name: { type: \"string\" }, age: { type: \"int\" }, course: { type: \"string\" }, marks: { type: \"int\" } } } } })",
+        "db_type": "MongoDB",
+        "timestamp": "22 May 2026, 07:01"
+      },
+      {
+        "id": "2026-05-22T06:53:16.587879",
+        "question": "create collection students with name, age, course, marks",
+        "query": "db.createCollection(\"students\", { validator: { $jsonSchema: { required: [ \"name\", \"age\", \"course\", \"marks\" ], properties: { name: { type: \"string\" }, age: { type: \"int\" }, course: { type: \"string\" }, marks: { type: \"int\" } } } } })",
+        "db_type": "MongoDB",
+        "timestamp": "22 May 2026, 06:53"
+      },
+      {
+        "id": "2026-05-22T06:52:14.126160",
+        "question": "insert in employee sakshi. 30000",
+        "query": "insertOne({ name: \"sakshi\", salary: 30000 })",
+        "db_type": "MongoDB",
+        "timestamp": "22 May 2026, 06:52"
+      },
+      {
+        "id": "2026-05-22T06:51:20.428613",
+        "question": "show table student3",
+        "query": "SELECT * FROM student3",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 06:51"
+      },
+      {
+        "id": "2026-05-22T06:51:10.046569",
+        "question": "insert in table student3 (53,vaishnavi,98)",
+        "query": "INSERT INTO student3 (rollNo, name, marks) VALUES (53, 'vaishnavi', 98)",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 06:51"
+      },
+      {
+        "id": "2026-05-22T06:50:35.148136",
+        "question": "create table student3 with attribute rollNo,name,marks",
+        "query": "CREATE TABLE IF NOT EXISTS student3 (\n    rollNo INTEGER PRIMARY KEY,\n    name VARCHAR(50),\n    marks INTEGER\n)",
+        "db_type": "SQL",
+        "timestamp": "22 May 2026, 06:50"
+      }
+    ],
+    "favourites": []
+  },
+  "Trisha": {
+    "history": [
+      {
+        "id": "2026-05-25T19:57:41.676346",
+        "question": "show table employee",
+        "query": "SELECT * FROM employee3",
+        "db_type": "SQL",
+        "timestamp": "25 May 2026, 19:57"
+      },
+      {
+        "id": "2026-05-25T19:57:30.502914",
+        "question": "insert into table (24, rudra, 40000), (25,Trisha, 50000)",
+        "query": "INSERT INTO employee3 (id, name, salary) VALUES (24, 'rudra', 40000), (25, 'Trisha', 50000)",
+        "db_type": "SQL",
+        "timestamp": "25 May 2026, 19:57"
+      },
+      {
+        "id": "2026-05-25T19:56:59.580148",
+        "question": "create table employee3 with attribute id, name , slaary",
+        "query": "CREATE TABLE IF NOT EXISTS employee3 (\n    id INTEGER PRIMARY KEY AUTOINCREMENT,\n    name VARCHAR(50),\n    salary DECIMAL(10,2)\n)",
+        "db_type": "SQL",
+        "timestamp": "25 May 2026, 19:56"
+      },
+      {
+        "id": "2026-05-25T19:56:38.782263",
+        "question": "drop table employee",
+        "query": "DROP TABLE IF EXISTS employee",
+        "db_type": "SQL",
+        "timestamp": "25 May 2026, 19:56"
+      },
+      {
+        "id": "2026-05-25T19:56:10.816769",
+        "question": "insert in table employee (24,Rudra, 40000), (25, trisha, 50000)",
+        "query": "INSERT INTO employee (emp_id, name, contact) VALUES (24, 'Rudra', 40000), (25, 'trisha', 50000)",
+        "db_type": "SQL",
+        "timestamp": "25 May 2026, 19:56"
+      },
+      {
+        "id": "2026-05-25T19:55:22.769853",
+        "question": "create table employee with attribute id, name, salary",
+        "query": "CREATE TABLE IF NOT EXISTS employee (\n    id INTEGER PRIMARY KEY AUTOINCREMENT,\n    name VARCHAR(50),\n    salary DECIMAL(10,2)\n)",
+        "db_type": "SQL",
+        "timestamp": "25 May 2026, 19:55"
+      }
+    ],
+    "favourites": []
+  }
+}

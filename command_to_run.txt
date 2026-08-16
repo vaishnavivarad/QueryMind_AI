@@ -1,0 +1,3 @@
+python app.py
+
+tyachya aadhi tithe venv create karaycha...allready kelela aahe but incase kadhi karava lagla tr

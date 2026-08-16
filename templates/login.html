@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QueryMind AI — Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0e1a;
+  --card:#111827;
+  --border:#1e293b;
+  --accent:#6366f1;
+  --accent2:#06b6d4;
+  --accent3:#8b5cf6;
+  --text:#f1f5f9;
+  --muted:#64748b;
+  --success:#10b981;
+  --error:#ef4444;
+  --glow: 0 0 40px rgba(99,102,241,0.25);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Space Grotesk',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  position:relative;
+}
+
+/* animated background */
+.bg-mesh{
+  position:fixed;inset:0;
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 10%, rgba(99,102,241,0.15) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 80%, rgba(6,182,212,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 50% at 50% 50%, rgba(139,92,246,0.08) 0%, transparent 70%);
+  z-index:0;
+  animation:meshShift 8s ease-in-out infinite alternate;
+}
+@keyframes meshShift{
+  from{filter:hue-rotate(0deg)}
+  to{filter:hue-rotate(15deg)}
+}
+
+.particles{position:fixed;inset:0;z-index:0;overflow:hidden}
+.particle{
+  position:absolute;border-radius:50%;
+  animation:float linear infinite;
+  opacity:0.4;
+}
+@keyframes float{
+  0%{transform:translateY(100vh) rotate(0deg);opacity:0}
+  10%{opacity:0.4}
+  90%{opacity:0.4}
+  100%{transform:translateY(-20px) rotate(720deg);opacity:0}
+}
+
+/* grid lines */
+.grid-lines{
+  position:fixed;inset:0;z-index:0;
+  background-image:
+    linear-gradient(rgba(99,102,241,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(99,102,241,0.04) 1px, transparent 1px);
+  background-size:60px 60px;
+}
+
+/* card */
+.auth-wrap{
+  position:relative;z-index:10;
+  width:100%;max-width:480px;
+  padding:20px;
+}
+
+.logo-area{
+  text-align:center;
+  margin-bottom:36px;
+}
+.logo-icon{
+  width:72px;height:72px;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  border-radius:20px;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:32px;
+  box-shadow:0 0 40px rgba(99,102,241,0.4);
+  margin-bottom:16px;
+  animation:logoGlow 2s ease-in-out infinite alternate;
+}
+@keyframes logoGlow{
+  from{box-shadow:0 0 30px rgba(99,102,241,0.4)}
+  to{box-shadow:0 0 60px rgba(99,102,241,0.7)}
+}
+.logo-area h1{
+  font-size:28px;font-weight:700;
+  background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.logo-area p{color:var(--muted);font-size:14px;margin-top:4px}
+
+.card{
+  background:rgba(17,24,39,0.85);
+  border:1px solid rgba(99,102,241,0.2);
+  border-radius:24px;
+  padding:40px;
+  backdrop-filter:blur(20px);
+  box-shadow:var(--glow), 0 25px 60px rgba(0,0,0,0.4);
+}
+
+/* tabs */
+.tabs{
+  display:flex;background:rgba(0,0,0,0.3);
+  border-radius:12px;padding:4px;margin-bottom:32px;
+}
+.tab-btn{
+  flex:1;padding:10px;border:none;background:transparent;
+  color:var(--muted);font-family:inherit;font-size:14px;font-weight:600;
+  border-radius:10px;cursor:pointer;transition:all .25s;
+}
+.tab-btn.active{
+  background:linear-gradient(135deg,var(--accent),var(--accent3));
+  color:#fff;
+  box-shadow:0 4px 15px rgba(99,102,241,0.4);
+}
+
+/* form */
+.form-group{margin-bottom:20px}
+.form-group label{
+  display:block;font-size:13px;font-weight:600;color:var(--muted);
+  margin-bottom:8px;letter-spacing:.5px;text-transform:uppercase;
+}
+.input-wrap{position:relative}
+.input-wrap .icon{
+  position:absolute;left:14px;top:50%;transform:translateY(-50%);
+  font-size:16px;pointer-events:none;
+}
+.form-group input{
+  width:100%;padding:13px 14px 13px 42px;
+  background:rgba(0,0,0,0.3);border:1px solid var(--border);
+  border-radius:12px;color:var(--text);
+  font-family:'Space Grotesk',sans-serif;font-size:15px;
+  transition:all .25s;outline:none;
+}
+.form-group input:focus{
+  border-color:var(--accent);
+  box-shadow:0 0 0 3px rgba(99,102,241,0.15);
+}
+
+.btn-primary{
+  width:100%;padding:14px;
+  background:linear-gradient(135deg,var(--accent),var(--accent3));
+  border:none;border-radius:12px;color:#fff;
+  font-family:inherit;font-size:16px;font-weight:700;
+  cursor:pointer;transition:all .25s;
+  box-shadow:0 4px 20px rgba(99,102,241,0.4);
+  letter-spacing:.5px;
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(99,102,241,0.5)}
+.btn-primary:active{transform:translateY(0)}
+.btn-primary:disabled{opacity:.6;cursor:not-allowed;transform:none}
+
+.alert{
+  padding:12px 16px;border-radius:10px;font-size:14px;
+  margin-bottom:16px;display:none;
+  font-weight:500;
+}
+.alert.success{background:rgba(16,185,129,0.15);border:1px solid rgba(16,185,129,0.3);color:var(--success)}
+.alert.error{background:rgba(239,68,68,0.15);border:1px solid rgba(239,68,68,0.3);color:var(--error)}
+.alert.show{display:block}
+
+.form-panel{display:none}
+.form-panel.active{display:block}
+
+.spinner{
+  display:inline-block;width:16px;height:16px;
+  border:2px solid rgba(255,255,255,0.3);
+  border-top-color:#fff;border-radius:50%;
+  animation:spin .7s linear infinite;vertical-align:middle;margin-right:6px;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.footer-note{text-align:center;margin-top:24px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="bg-mesh"></div>
+<div class="grid-lines"></div>
+<div class="particles" id="particles"></div>
+
+<div class="auth-wrap">
+  <div class="logo-area">
+    <div class="logo-icon">🧠</div>
+    <h1>QueryMind AI</h1>
+    <p>Talk to your database in plain English</p>
+  </div>
+
+  <div class="card">
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab('login')">Login</button>
+      <button class="tab-btn" onclick="switchTab('signup')">Sign Up</button>
+    </div>
+
+    <div id="alertBox" class="alert"></div>
+
+    <!-- LOGIN -->
+    <div class="form-panel active" id="loginPanel">
+      <div class="form-group">
+        <label>Username</label>
+        <div class="input-wrap">
+          <span class="icon">👤</span>
+          <input type="text" id="loginUser" placeholder="Enter username" autocomplete="username">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <div class="input-wrap">
+          <span class="icon">🔒</span>
+          <input type="password" id="loginPass" placeholder="Enter password" autocomplete="current-password">
+        </div>
+      </div>
+      <button class="btn-primary" id="loginBtn" onclick="doLogin()">Login →</button>
+    </div>
+
+    <!-- SIGNUP -->
+    <div class="form-panel" id="signupPanel">
+      <div class="form-group">
+        <label>Username</label>
+        <div class="input-wrap">
+          <span class="icon">👤</span>
+          <input type="text" id="signUser" placeholder="Choose a username">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email (optional)</label>
+        <div class="input-wrap">
+          <span class="icon">📧</span>
+          <input type="email" id="signEmail" placeholder="your@email.com">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <div class="input-wrap">
+          <span class="icon">🔒</span>
+          <input type="password" id="signPass" placeholder="Choose a strong password">
+        </div>
+      </div>
+      <button class="btn-primary" id="signupBtn" onclick="doSignup()">Create Account →</button>
+    </div>
+  </div>
+
+  <div class="footer-note">Powered by Gemini AI · Your data stays local</div>
+</div>
+
+<script>
+// particles
+const pc = document.getElementById('particles');
+const colors = ['#6366f1','#06b6d4','#8b5cf6','#10b981'];
+for(let i=0;i<25;i++){
+  const p=document.createElement('div');
+  p.className='particle';
+  const s=Math.random()*6+3;
+  p.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*100}%;
+    background:${colors[Math.floor(Math.random()*colors.length)]};
+    animation-duration:${Math.random()*15+10}s;animation-delay:${Math.random()*10}s`;
+  pc.appendChild(p);
+}
+
+function switchTab(tab){
+  document.querySelectorAll('.tab-btn').forEach((b,i)=>{
+    b.classList.toggle('active', (tab==='login'&&i===0)||(tab==='signup'&&i===1));
+  });
+  document.getElementById('loginPanel').classList.toggle('active', tab==='login');
+  document.getElementById('signupPanel').classList.toggle('active', tab==='signup');
+  showAlert('','');
+}
+
+function showAlert(msg,type){
+  const a=document.getElementById('alertBox');
+  a.textContent=msg;
+  a.className='alert '+(type||'');
+  if(msg) a.classList.add('show');
+}
+
+async function doLogin(){
+  const btn=document.getElementById('loginBtn');
+  const u=document.getElementById('loginUser').value.trim();
+  const p=document.getElementById('loginPass').value;
+  if(!u||!p){showAlert('Please fill all fields','error');return;}
+  btn.disabled=true;
+  btn.innerHTML='<span class="spinner"></span>Logging in...';
+  const res=await fetch('/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:u,password:p})});
+  const d=await res.json();
+  if(d.success){showAlert('Welcome back! Redirecting...','success');setTimeout(()=>location.href='/dashboard',800);}
+  else{showAlert(d.message,'error');btn.disabled=false;btn.innerHTML='Login →';}
+}
+
+async function doSignup(){
+  const btn=document.getElementById('signupBtn');
+  const u=document.getElementById('signUser').value.trim();
+  const e=document.getElementById('signEmail').value.trim();
+  const p=document.getElementById('signPass').value;
+  if(!u||!p){showAlert('Username and password required','error');return;}
+  if(p.length<6){showAlert('Password must be at least 6 characters','error');return;}
+  btn.disabled=true;
+  btn.innerHTML='<span class="spinner"></span>Creating account...';
+  const res=await fetch('/signup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:u,email:e,password:p})});
+  const d=await res.json();
+  if(d.success){showAlert(d.message,'success');setTimeout(()=>switchTab('login'),1200);}
+  else{showAlert(d.message,'error');}
+  btn.disabled=false;btn.innerHTML='Create Account →';
+}
+
+// enter key
+document.addEventListener('keydown',e=>{
+  if(e.key==='Enter'){
+    if(document.getElementById('loginPanel').classList.contains('active'))doLogin();
+    else doSignup();
+  }
+});
+</script>
+</body>
+</html>
